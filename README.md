@@ -1,18 +1,24 @@
-﻿# Float 24x7 — static concept demo
+﻿# Float 24×7 · An evening afloat
 
-Open `index.html` in a modern browser, or serve this folder with `python -m http.server 8000` and visit http://localhost:8000. Upload the files and `assets` folder to any static host. There is no build step, API, backend, booking, payment or messaging integration.
+Open [index.html](index.html) in Chrome or serve this directory on a static host. Keep the HTML, CSS, three JavaScript files and the assets directory together. No build or API key is required. For local testing, `python -m http.server 8000 --bind 127.0.0.1` serves the page at http://127.0.0.1:8000/. Use hosting with HTTP byte ranges for seeking in the full film.
 
-All images are conceptual, not venue photography. The dining, bar, rooftop and club scenes are AI-generated concept images. Venue hours, phone, exact address, menu and prices require client confirmation. Sample event dates and descriptions are fictional.
+## Experience
 
-The page follows one evening in order: arrival, dining, bar, rooftop and club. A slim reading indicator and scene label support the scroll narrative. Motion is disabled for visitors who prefer reduced motion.
+- Scroll the seven chapters, use the arrow controls, or choose a chapter under Experiences. Each chapter starts on its poster and loads its short H.264 MP4 when needed. Changing chapters moves through the arrival, welcome, bar, kitchen, dining room, rooftop and Triton Club.
+- Watch film opens [the 53-second cut](assets/evening.mp4). Sound is off initially. The Sound button controls the original instrumental loop, and the film has separate playback and volume controls. The lake scenes use music alone. Ice, fizz, sizzling, table service and a bass pulse follow the corresponding shots.
+- Reduced motion and browser data saving skip background video. Reduced motion also disables smooth scrolling and reveal animations. With scripts disabled the story is presented as a sequence of stills and phone and map links remain available.
+- The gallery, menu tabs, event editor and WhatsApp enquiry builder require JavaScript. No private keys, external scripts or remote fonts are used. Manrope and Cormorant Garamond are bundled with their OFL licences.
 
-The four `.webp` scene images were made with the built-in image generator, using `lake-approach.png` as an architectural and colour reference. Their briefs were: a blue-hour dining room with lake-facing windows; an intimate amber-lit bar beside the night lake; a rooftop terrace at the last light of sunset; and a restrained violet-lit club scene. The original PNG is retained as a source asset; the page serves a smaller WebP copy.
+## Content and bookings
 
-Edit `events.js` to change the initial sample event list. The event editor stores changes only in the current browser's localStorage, not in the file or on other devices. Reset restores the defaults. Uploaded images are limited to 1 MB; browser storage limits still apply.
+The phone number +91 77538 88602 comes from the [venue website](https://float247.in/) and [public listing](https://indiarestros.com/r/float-24x7-phase-3rd-9bb1hx1bc4). The location and booking options are based on [Swiggy Dineout for the rooftop](https://www.swiggy.com/restaurants/gorakhpur/taramandal/azzure-rooftop-by-float-24-7-1492225/dineout) and [Triton Club](https://www.swiggy.com/restaurants/gorakhpur/taramandal/triton-club-by-float-24-7-1492229/dineout). The project retains the original spelling Azzuree. The Dineout listing uses Azzure.
 
-## Asset replacement and shot list
+Confirm that the team receives WhatsApp at this number before launch. The guest reviews and sends a draft in WhatsApp. Dates and times use Gorakhpur local time. There is no on-site inventory, payment or automatic table confirmation. The website never stores reservation data. Swiggy handles its own availability and booking flow.
 
-Replace `assets/lake-approach.webp` and the four `.webp` scenes with licensed venue photography once available, retaining the filenames or updating their references in `style.css`. Capture the approach, dining room, bar, Azzuree rooftop, Triton Club and lake at night with consistent eye level and lighting. Compress images for the web, and update conceptual labels only when imagery is verified as actual venue photography.
+Edit the illustrative dining and drinks selections in `app.js` and the sample programme in `events.js`. Event changes made in the browser are local to that browser and website origin. Uploaded images must be under 1 MB. Reset restores the file defaults. The editor is for preview and can be removed when a live calendar is connected.
 
-Scroll animation uses native scroll position and is disabled for reduced motion and simplified on small screens. With JavaScript unavailable, chapters remain in their original order and content remains readable; interactive demo tools require JavaScript. Web fonts fall back to system fonts when offline.
+## Visual production
 
+See [ART-DIRECTION.md](ART-DIRECTION.md) for image prompts and source details. The supplied architectural reference and generated scenes are conceptual. Confirm the actual venue, menu, schedule, contact information and reservation policies before public release. Use absolute production URLs for social metadata when the public domain is known.
+
+The delivery uses 1280 × 720 MP4s and responsive WebP posters. The approved Higgsfield Genjutsu motion transfer is pending. For now the bridge scene uses the camera reference produced in the Higgsfield media sandbox. The rest of the film combines locally animated stills and procedural effects.
